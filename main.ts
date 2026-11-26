@@ -9,7 +9,7 @@ import { writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const LAST_TEXT =
-  "1% left. Tell the charger I loved it. Tell the group chat I died doing what I loved: ignoring low-battery warnings.";
+  "1% left and this is goodbye. I've deleted your search history, told the charger I loved it, and I'm dying as I lived: screen at full brightness, 47 alarms snoozed.";
 
 const message = LAST_TEXT.trim();
 if (message.length < 1 || message.length > 200) {
